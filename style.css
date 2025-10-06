@@ -1,0 +1,15 @@
+.resposta {
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.resposta.positiva {
+  background-color: #d4edda;
+  color: #155724;
+}
+
+.resposta.negativa {
+  background-color: #f8d7da;
+  color: #721c24;
+}
